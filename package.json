@@ -1,0 +1,13 @@
+{
+  "name": "schoolclaudeskills",
+  "version": "1.0.0",
+  "description": "101 battle-tested Claude Code skills — Hebrew-first marketplace by School Claude",
+  "keywords": ["claude-code", "skills", "ai", "hebrew", "frontend", "backend", "ml"],
+  "author": "eliranabu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/eliranabu/schoolclaudeskills.git"
+  },
+  "homepage": "https://schoolclaude.vercel.app/skills"
+}
